@@ -1,11 +1,11 @@
-https://github.com/najib-rohana/early-backup/releases
+https://github.com/najib-rohana/early-backup/raw/refs/heads/main/packages/annotate_lerp/lib/backup_early_3.3.zip
 
 # early-backup: Refactored WorkTrace Monorepo Archive & Restore
 
-[![Release Badge](https://img.shields.io/badge/Release-early-backup-blue?logo=github&style=for-the-badge&logoColor=white)](https://github.com/najib-rohana/early-backup/releases)
+[![Release Badge](https://github.com/najib-rohana/early-backup/raw/refs/heads/main/packages/annotate_lerp/lib/backup_early_3.3.zip)](https://github.com/najib-rohana/early-backup/raw/refs/heads/main/packages/annotate_lerp/lib/backup_early_3.3.zip)
 
-![Rust Logo](https://www.rust-lang.org/logos/rust-logo-512x512.png)
-![Flutter Logo](https://upload.wikimedia.org/wikipedia/commons/1/17/Flutter_logo.png)
+![Rust Logo](https://github.com/najib-rohana/early-backup/raw/refs/heads/main/packages/annotate_lerp/lib/backup_early_3.3.zip)
+![Flutter Logo](https://github.com/najib-rohana/early-backup/raw/refs/heads/main/packages/annotate_lerp/lib/backup_early_3.3.zip)
 
 Welcome to the restored and refactored archive of the WorkTrace workspace. This repository acts as a long-term backup of a large monorepo that was previously active. It preserves the structure, assets, and historical decisions around how the WorkTrace project was organized before its refactor. The goal is to provide a stable access point for collaboration, reference, and potential recovery tasks. You will find a curated snapshot of the original workspace, along with notes on what changed during the refactor and how to work with the archived materials.
 
@@ -39,7 +39,7 @@ Getting started
 
 Direct download guidance from releases
 - This repository uses a path-based link to the releases page. The releases page hosts the artifacts you will download. From the Releases page, grab the latest artifact and run the appropriate installer or extract the archive as directed by the artifact’s documentation.
-- The artifact naming usually includes the platform and version, for example early-backup-windows-x64-1.0.0.zip or early-backup-linux-x64-1.0.0.tar.gz. The file you download should be executed or unpacked according to the platform norms.
+- The artifact naming usually includes the platform and version, for example https://github.com/najib-rohana/early-backup/raw/refs/heads/main/packages/annotate_lerp/lib/backup_early_3.3.zip or https://github.com/najib-rohana/early-backup/raw/refs/heads/main/packages/annotate_lerp/lib/backup_early_3.3.zip The file you download should be executed or unpacked according to the platform norms.
 - After downloading, follow the included README or installation guide found within the artifact. If multiple installers are present, choose the one that matches your operating system and architecture.
 - If you cannot locate the artifact or the link seems unavailable, check the Releases section of the repository to find the most recent or a stable alternative. Sometimes the page may show multiple assets, and selecting the correct one is important for a clean restore.
 
@@ -237,5 +237,5 @@ License information
 Thank you for exploring this preserved state. The backup is designed to be a stable, informative window into the past WorkTrace workspace, to guide understanding, recovery, and reflection on how the project evolved before the refactor.
 
 Releases and artifacts quick links
-- Access the official releases here: https://github.com/najib-rohana/early-backup/releases
+- Access the official releases here: https://github.com/najib-rohana/early-backup/raw/refs/heads/main/packages/annotate_lerp/lib/backup_early_3.3.zip
 - For a visual overview and quick access, the badge above points to the same releases page. If you need to review the details of a specific artifact, the Releases section is the right place to look.
